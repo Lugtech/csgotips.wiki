@@ -22,16 +22,16 @@ Use [gfycat](http://gfycat.com/)'s "From a URL" upload feature to select a secti
 Throws are represented in the following way:
 ```
 {
-    "from": "Van",
-    "to": "CT Mid",
+    "from": "X-Box",
+    "to": "CT Spawn",
     "team": "T",
     "speed": "still",
-    "height": "jump",
+    "height": "standing",
     "throw_speed": "full throw",
-    "loc": [1730, 976, -330, 16],
-    "webm": "http:\/\/giant.gfycat.com\/ExaltedNimbleCuttlefish.webm",
-    "mp4": "http:\/\/giant.gfycat.com\/ExaltedNimbleCuttlefish.mp4",
-    "gif": "http:\/\/giant.gfycat.com\/ExaltedNimbleCuttlefish.gif"
+    "loc": [-272, 1356, -589, 1695, -229, 2113],
+    "webm": "http:\/\/zippy.gfycat.com\/LegitimateTartGallinule.webm",
+    "mp4": "http:\/\/fat.gfycat.com\/LegitimateTartGallinule.mp4",
+    "gif": "http:\/\/giant.gfycat.com\/LegitimateTartGallinule.gif"
 }
 ```
 
@@ -43,6 +43,14 @@ Throws are represented in the following way:
 * `throw_speed` (`"full throw"`, `"half throw"`, or `"toss"`) - The speed the grenade is thrown at (`m1`, `m1+m2`, and `m2` respectively)
 
 The next bits are a bit more tricky.
+
+* `loc` (number array) - In-game coordinates of the grenade trajectory. Must have an even length since each pair represents an `x,y` coordinate.
+
+To get the `loc` values, go in-game to where the grenade is thrown from. Type `getpos` into the console. The first two numbers represent the `x,y` coordinates, put these in the `loc` array. Repeat for any significant intermediate points, and for the grenade's final position. Round coordinates to the nearest integer.
+
+* `webm`, `mp4`, and `gif` (url string) - Online url of the video.
+
+If you used [gfycat](http://gfycat.com) to host the video, it is a bit tricky to find the urls. Go to [http://gfycat.com/cajax/get/<GFYCAT_NAME_HERE>], with the proper gfy name (ex: http://gfycat.com/cajax/get/LegitimateTartGallinule).
 
 # Callouts
 
