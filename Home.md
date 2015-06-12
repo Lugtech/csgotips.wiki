@@ -2,9 +2,9 @@ Welcome to the [CS:GO.Tips](http://www.csgo.tips/) wiki! This page is for users 
 
 # Contents
 
-* [Grenade Throws](#Grenade)
-* [Callouts](#Callouts)
-* [Maps](#Maps)
+* [Grenade Throws](#grenade)
+* [Callouts](#callouts)
+* [Maps](#maps)
 
 # Grenade Throws
 
