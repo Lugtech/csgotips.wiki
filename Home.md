@@ -11,3 +11,6 @@ Welcome to the [CS:GO.Tips](http://www.csgo.tips/) wiki! This page is for users 
 # Callouts
 
 # Maps
+  
+  
+  
