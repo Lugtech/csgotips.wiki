@@ -20,18 +20,20 @@ Use [gfycat](http://gfycat.com/)'s "From a URL" upload feature to select a secti
 
 ## Creating the JSON representation
 Throws are represented in the following way:
-    {
-        "from": "Van",
-        "to": "CT Mid",
-        "team": "T",
-        "speed": "still",
-        "height": "jump",
-        "throw_speed": "full throw",
-        "loc": [1730, 976, -330, 16],
-        "webm": "http:\/\/giant.gfycat.com\/ExaltedNimbleCuttlefish.webm",
-        "mp4": "http:\/\/giant.gfycat.com\/ExaltedNimbleCuttlefish.mp4",
-        "gif": "http:\/\/giant.gfycat.com\/ExaltedNimbleCuttlefish.gif"
-    }
+```
+{
+    "from": "Van",
+    "to": "CT Mid",
+    "team": "T",
+    "speed": "still",
+    "height": "jump",
+    "throw_speed": "full throw",
+    "loc": [1730, 976, -330, 16],
+    "webm": "http:\/\/giant.gfycat.com\/ExaltedNimbleCuttlefish.webm",
+    "mp4": "http:\/\/giant.gfycat.com\/ExaltedNimbleCuttlefish.mp4",
+    "gif": "http:\/\/giant.gfycat.com\/ExaltedNimbleCuttlefish.gif"
+}
+```
 
 * `from` (string) - Start location of throw
 * `to` (string) - End location of throw
