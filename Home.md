@@ -15,7 +15,7 @@ There are two ways to upload a throw (A or B):
 #### A: Film yourself
 Use a game-capturing program of your choice to film the grenade throw. The video should be as short as possible, and under 15 seconds. It can also be edited after filming. Upload to [gfycat](http://gfycat.com/), or other compatible video host.
 
-#### B: Upload via YouTube or other service
+#### B: Upload from a URL
 Use [gfycat](http://gfycat.com/)'s "From a URL" upload feature to select a section of a video, then upload.
 
 ### Creating the Throw JSON
