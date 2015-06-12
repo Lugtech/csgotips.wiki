@@ -54,8 +54,34 @@ If you used [gfycat](http://gfycat.com) to host the video, it is a bit tricky to
 
 ### Submitting
 
-In the repository, go to the corresponding `maps/<mapname>.json` file. Click edit, then paste the now-complete throw JSON at the end of the corresponding array (`smokes`, `fires`, or `flashes`) with a comma. Save, and submit a pull request.
+In the repository, go to the corresponding `maps/<MAP_NAME>.json` file. Click edit, then paste the now-complete throw JSON at the end of the corresponding array (`smokes`, `fires`, or `flashes`) with a comma. Save, and submit a pull request.
 
 ## Callouts
 
+Callouts are represented in a separate SVG file. See the existing `callouts/<MAP_NAME>.svg` files, and see how they are done. Edit (or add) a callout file, then submit a pull request.
+
+If you don't know how to edit SVG files, callouts can be submitted via an 'issues' ticket.
+
 ## Maps
+
+`maps/<MAP_NAME>.json` files are in the following format (callouts can be blank if none exist):
+```
+{
+    "name": "Zoo",
+    "minimap": "http://i.imgur.com/G0mx85Z.png",
+    "callouts": "callouts/zoo.svg",
+    "thumb": "http://i.imgur.com/faj55sM.jpg",
+    "pos_x": -2435,
+    "pos_y": 6116,
+    "scale": 7,
+    "smokes": [ ... ],
+    "fires": [ ... ],
+    "flashes": [ ... ]
+}
+```
+
+The following paths are relative to your CS:GO folder, which is something like: `C:\Program Files (x86)\Steam\steamapps\common\Counter-Strike Global Offensive`
+
+* `thumb` is found in `csgo/maps/de_mapname.png`, and needs to be uploaded to an imagehost such as [imgur](http://imgur.com).
+* `minimap` is found in `csgo/resource/overviews/de_mapname_radar.dds` and needs to be converted to `png` using something like [this](http://www.office-converter.com/DDS-to-PNG) and uploaded to an imagehost.
+* `pos_x`, `pos_y`, and `scale` are found in `csgo/resource/overviews/de_mapname.txt`
